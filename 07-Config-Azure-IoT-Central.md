@@ -90,3 +90,8 @@ In this exercise, you'll follow detailed steps to customize your Azure IoT Centr
 1. To explore the device views, select the weather and pollution tabs.
 
     ![](media/iot-central-device-tabs.png)
+
+
+## Notes on pollution
+
+Pollutants produced by vehicle exhausts include carbon monoxide, hydrocarbons, nitrogen oxides, particles, volatile organic compounds and sulfur dioxide. Hydrocarbons and nitrogen oxides react with sunlight and warm temperatures to form ground-level ozone. Ground-level ozone, a main ingredient in smog, can cause upper respiratory problems and lung damage.

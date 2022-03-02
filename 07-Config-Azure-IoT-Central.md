@@ -71,6 +71,8 @@ In this exercise, you'll follow detailed steps to customize your Azure IoT Centr
     1. pm2_5 (particulate matter 2.5)
     1. so2 (sulphur dioxide)
 
+> Notes. Pollutants produced by vehicle exhausts include carbon monoxide, hydrocarbons, nitrogen oxides, particles, volatile organic compounds and sulfur dioxide. Hydrocarbons and nitrogen oxides react with sunlight and warm temperatures to form ground-level ozone. Ground-level ozone, a main ingredient in smog, can cause upper respiratory problems and lung damage.
+
 1. Select **Update**.
 1. Select **Save**.
 1. Select **Back**.
@@ -91,7 +93,3 @@ In this exercise, you'll follow detailed steps to customize your Azure IoT Centr
 
     ![](media/iot-central-device-tabs.png)
 
-
-## Notes on pollution
-
-Pollutants produced by vehicle exhausts include carbon monoxide, hydrocarbons, nitrogen oxides, particles, volatile organic compounds and sulfur dioxide. Hydrocarbons and nitrogen oxides react with sunlight and warm temperatures to form ground-level ozone. Ground-level ozone, a main ingredient in smog, can cause upper respiratory problems and lung damage.

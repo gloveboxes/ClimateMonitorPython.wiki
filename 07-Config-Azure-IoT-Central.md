@@ -62,14 +62,14 @@ In this exercise, you'll follow detailed steps to customize your Azure IoT Centr
 1. Select **Capability**.
 1. In the capability list, select **aqi**.
 1. Repeat adding capabilites, and add the following capabilities.
-    1. co
-    1. nh3
-    1. no
-    1. no2
-    1. o3
-    1. pm10
-    1. pm2_5
-    1. so2
+    1. co (carbon monoxide)
+    1. nh3 (ammonia)
+    1. no (nitrous oxide)
+    1. no2 (nitrous dioxide)
+    1. o3 (ozone)
+    1. pm10 (particulate matter 10)
+    1. pm2_5 (particulate matter 2.5)
+    1. so2 (sulphur dioxide)
 
 1. Select **Update**.
 1. Select **Save**.

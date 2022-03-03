@@ -6,7 +6,7 @@ In this exercise, you'll follow detailed steps to customize your Azure IoT Centr
 
 ## Import the Climate monitor template
 
-1. On the left pane, select **Device templates**, then select **Climate monitor**.
+1. On the left pane, select **Device templates**
 1. Select **+ New**
 1. Select **IoT Device**
 1. Select **Next: Customize**

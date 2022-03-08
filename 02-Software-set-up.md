@@ -38,18 +38,18 @@ pip3 install -r requirements.txt
 
 ## Generate an Open Weather Map API Key
 
-1. From your browswer navigate to [https://openweathermap.org/api](https://openweathermap.org/api)
+1. From your browser navigate to [https://openweathermap.org/api](https://openweathermap.org/api)
 1. Sign into Open Weather Map
 1. Select **API** from the Open Weather Map main menu.
 1. Subscribe to the Current Weather Data. Select the **Free** option, and select **Get API key**.
 1. Repeat and subscribe to the Air Pollution API. Select the **Free** option, and select **Get API key**.
 1. Select **API Keys** from the Open Weather Map site.
-1. Cope the Open Weather Map API key somewhere safe as you will need this data when you start the Climate monitor.
+1. Copy the Open Weather Map API key somewhere safe as you will need this data when you start the Climate monitor.
 
 ## Generate an Air Visual API Key
 
-1. From your browswer navigate to [https://www.iqair.com/au/air-pollution-data-api](https://www.iqair.com/au/air-pollution-data-api)
+1. From your browser navigate to [https://www.iqair.com/au/air-pollution-data-api](https://www.iqair.com/au/air-pollution-data-api)
 1. Login to the web site. 
 1. Select **Get started**
 1. Select **Community free**, **Start now**.
-1. Cope the Air Visual API key somewhere safe as you will need this data when you start the Climate monitor.
+1. Copy the Air Visual API key somewhere safe as you will need this data when you start the Climate monitor.
